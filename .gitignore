@@ -1,0 +1,9 @@
+# Diagram (drawio)
+*.bkp
+
+# vim
+*.swp
+
+# python
+*.py[cod]
+__pycache__
